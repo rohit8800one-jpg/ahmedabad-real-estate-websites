@@ -1,0 +1,78 @@
+{
+ "slug": "jay-real-estate",
+ "client_display_name": "Jay real estate",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "cast": "west",
+ "style": "documentary_natural",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 98250 50689",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Jay real estate"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "She Made",
+   "line2": "a Promise."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Working Late",
+   "line": "Her mother's photo nearby",
+   "portal": "photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "Nights that built a dream",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Booking papers, her name",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A small box for mother",
+   "portal": "key-box lid opening"
+  },
+  {
+   "n": 5,
+   "title": "Mother Enters",
+   "line": "Hand in hand, through the door",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Her Own Corner",
+   "line": "With Jay real estate",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 558,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Ahmedabad deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S05-west-documentary_natural-g1"
+}
