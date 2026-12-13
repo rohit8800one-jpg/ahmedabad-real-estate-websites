@@ -1,0 +1,80 @@
+{
+ "brand": {
+  "accent": "#4E7D7A",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with M.S Enterprises & Real Estate Hathijan"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Room to",
+   "line2": "Grow."
+  }
+ ],
+ "client_display_name": "M.S Enterprises & Real Estate Hathijan",
+ "headline_variant": "H1",
+ "hero_weight_kb": 529,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Ahmedabad deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 63569 00355",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A little one is coming",
+   "n": 1,
+   "portal": "ultrasound photo frame",
+   "title": "Painting the Tiny Room"
+  },
+  {
+   "line": "No room to grow",
+   "n": 2,
+   "portal": "window",
+   "title": "The Squeezed Crib"
+  },
+  {
+   "line": "Hand on the belly",
+   "n": 3,
+   "portal": "sample-flat door",
+   "title": "The Sample Flat"
+  },
+  {
+   "line": "Balloons and sweets",
+   "n": 4,
+   "portal": "tablet screen",
+   "title": "Booking Day"
+  },
+  {
+   "line": "Her own room",
+   "n": 5,
+   "portal": "nursery doorway",
+   "title": "The Nursery"
+  },
+  {
+   "line": "With M.S Enterprises & Real Estate Hathijan",
+   "n": 6,
+   "portal": null,
+   "title": "First Steps"
+  }
+ ],
+ "slug": "m-s-enterprises-real-estate-hathijan",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "style": "fresh_monsoon",
+ "group_id": "S10-hindi_belt-fresh_monsoon-g1",
+ "city": "Noida",
+ "state": "Uttar Pradesh",
+ "nameboard": "composited"
+}
