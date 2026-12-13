@@ -1,0 +1,80 @@
+{
+ "brand": {
+  "accent": "#7E8C6F",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with Patrimonio Real Estate & Construction Management"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Own It",
+   "line2": "Early."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Your Place.",
+   "line2": "Your Rules."
+  }
+ ],
+ "client_display_name": "Patrimonio Real Estate & Construction Management",
+ "headline_variant": "H2",
+ "hero_weight_kb": 385,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "Ahmedabad deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "phone": "+91 96380 00989",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "The salary message",
+   "n": 1,
+   "portal": "laptop screen (phone substituted per task)",
+   "title": "First Salary"
+  },
+  {
+   "line": "Roommates and chaos",
+   "n": 2,
+   "portal": "window",
+   "title": "The Shared Room"
+  },
+  {
+   "line": "Where the furniture goes",
+   "n": 3,
+   "portal": "mirror in the show flat",
+   "title": "Imagining Home"
+  },
+  {
+   "line": "Proud parents, far away",
+   "n": 4,
+   "portal": "laptop screen",
+   "title": "Parents on the Call"
+  },
+  {
+   "line": "Own door, own keys",
+   "n": 5,
+   "portal": "front door",
+   "title": "Own Keys"
+  },
+  {
+   "line": "With Patrimonio Real Estate & Construction Management",
+   "n": 6,
+   "portal": null,
+   "title": "Housewarming"
+  }
+ ],
+ "slug": "patrimonio-real-estate-construction-management",
+ "story": "S11",
+ "story_name": "First Salary, First Flat",
+ "style": "documentary_natural",
+ "group_id": "S11-hindi_belt-documentary_natural-g1",
+ "city": "Noida",
+ "state": "Uttar Pradesh",
+ "nameboard": "composited"
+}
