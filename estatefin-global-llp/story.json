@@ -1,0 +1,77 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "hindi_belt",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with ESTATEFIN GLOBAL LLP"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity."
+  }
+ ],
+ "client_display_name": "ESTATEFIN GLOBAL LLP",
+ "headline_variant": "H1",
+ "hero_weight_kb": 444,
+ "images_generated": 5,
+ "images_used": 2,
+ "images_wasted": 3,
+ "locked": true,
+ "method": "Ahmedabad deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "phone": "+91 94293 63308",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "Calculator and papers",
+   "n": 1,
+   "portal": "laptop chart",
+   "title": "Comparing Options"
+  },
+  {
+   "line": "Where the city is going",
+   "n": 2,
+   "portal": "tablet screen",
+   "title": "The Growth Map"
+  },
+  {
+   "line": "New roads, new infrastructure",
+   "n": 3,
+   "portal": "car windshield",
+   "title": "The Site Visit"
+  },
+  {
+   "line": "Paperwork, checked twice",
+   "n": 4,
+   "portal": "document folder window",
+   "title": "Clear Title"
+  },
+  {
+   "line": "Roads and homes around it",
+   "n": 5,
+   "portal": "binoculars",
+   "title": "Years Later"
+  },
+  {
+   "line": "With ESTATEFIN GLOBAL LLP",
+   "n": 6,
+   "portal": null,
+   "title": "Decide With Clarity"
+  }
+ ],
+ "slug": "estatefin-global-llp",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "style": "soft_morning_pastel"
+}
