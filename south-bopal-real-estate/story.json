@@ -1,0 +1,105 @@
+{
+ "slug": "south-bopal-real-estate",
+ "client_display_name": "Ahmedabad Real Estate",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 99986 33795",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "cast": "west",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S03-west-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Ahmedabad Real Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit.",
+   "sub": "Plan. Choose. Commit."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Our First",
+   "line2": "Home.",
+   "sub": "Our First Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Sketching Dreams",
+   "line": "A layout on a notepad"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Holding hands, planning ahead"
+  },
+  {
+   "n": 3,
+   "title": "Choosing Our Unit",
+   "line": "One window, highlighted"
+  },
+  {
+   "n": 4,
+   "title": "The Ribbon Key",
+   "line": "A key tied with a ribbon"
+  },
+  {
+   "n": 5,
+   "title": "Across the Threshold",
+   "line": "Sweets and a lamp"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With Ahmedabad Real Estate"
+  }
+ ],
+ "hero_weight_kb": 416,
+ "scene_sizes_kb": {
+  "s1": 75,
+  "s2": 64,
+  "s3": 69,
+  "s4": 70,
+  "s5": 76,
+  "s6": 58
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Shared-scenes mode (rollout decision 2026-12-10): s3-s6 from shared group S03-west-golden_hour_cinematic-g1 (done, pixel-diff 0); s1+s2 unique per client with per-client character sheet; nameboard composited with nameboard.py where possible; mechanical PIL backwards composite (pilot/composite.py), pixel-diff 0 all 5 pastes; ring via pilot/build_ring.py.",
+ "nameboard": {
+  "rect": [
+   75,
+   105,
+   130,
+   130
+  ],
+  "font_size": 19,
+  "lines": [
+   "Ahmedabad",
+   "Real Estate"
+  ],
+  "text": "dark",
+  "board_luminance": 0.562
+ },
+ "nameboard_status": "named",
+ "defects": [
+  "character-sheet came back landscape (1920x1280); centre-crop shows husband, couple, wife in 3 strips - reference only, acceptable",
+  "s1-v2 kept: notepad huge centre-left, wife's face grazes paste zone; v1 also had 1 face in zone (husband); comp1 paste sits inside the notepad, reads clean",
+  "s2-v2 kept: tablet huge centre-right, husband's face grazes paste zone; v1 also had 1 face in zone (wife); comp2 paste sits inside the tablet, reads clean"
+ ]
+}
