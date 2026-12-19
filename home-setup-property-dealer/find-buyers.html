@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find Buyers — Home setup Property Dealer — Homes in Ratnadeep Flora, 210, opp. Sv Square, Ahmedabad, Ahmedabad — Homes in Ahmedabad, Ahmedabad</title>
+<style>*{box-sizing:border-box;font-family:system-ui,sans-serif}body{margin:0;background:#0d1420;color:#fff;padding:20px}
+.card{background:#16202f;border:1px solid #c9a227;border-radius:16px;padding:24px;max-width:600px;margin:auto}
+h1{color:#e8c766;margin:0 0 6px}.sub{color:#b8c4d6;margin-bottom:16px}
+input{width:100%;padding:14px;border-radius:10px;border:1px solid #2a3a52;background:#0d1420;color:#fff;font-size:16px}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:#c9a227;color:#0d1420;font-size:17px;font-weight:700;margin-top:12px;cursor:pointer}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.tab{padding:13px;border-radius:10px;border:1px solid #c9a227;background:transparent;color:#e8c766;font-weight:700;cursor:pointer}
+.tab.on{background:#c9a227;color:#0d1420}
+.row{background:#0d1420;border:1px solid #2a3a52;border-radius:12px;padding:14px;margin:10px 0}
+.name{font-weight:700;font-size:17px}.meta{color:#b8c4d6;font-size:14px;margin-top:3px}
+.tag{display:inline-block;background:#2456a6;color:#fff;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700}
+.tagv{background:#1e7d46}.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.act{text-align:center;padding:11px;border-radius:10px;text-decoration:none;font-weight:700}
+.call{background:#c9a227;color:#0d1420}.wa{background:#25d366;color:#062b16}
+.note{color:#b8c4d6;font-size:14px;line-height:1.6}</style></head><body><div class="card" id="app"></div>
+<script>
+const owners=[["CaratLane Jewellery CG Road", "CG Road", "8069248256"], ["BlueStone Jewellery CG Road", "Mercado, Chimanlal Girdharlal Rd", "8655403592"], ["MK JEWELS", "Surbhi Complex, Chimanlal Girdharlal Rd", "9513666000"], ["Zinzuwadia Jewellers", "SN House, Chimanlal Girdharlal Rd", "7926447771"], ["Zaveri & Co.", "Swagat Complex, Chimanlal Girdharlal Rd", "7926426868"], ["Samved Hospital", "Near Commerce Six Road, Navrangpura", "7961925700"], ["Nidhi Hospital", "Navrangpura", "7940232121"], ["Grace Hospital", "Navrangpura", "9081080001"], ["Life Care Hospital", "Sardar Patel Statue Circle", "7940204020"], ["Sushrusha Hospital", "Navrangpura", "7926468080"], ["Shailya Hospital", "Navrangpura", "9727766966"], ["Radiance Hospital", "Navrangpura", "7043211118"], ["TATA.CARS Showroom - Progressive Cars", "Shapath V, SG Highway", "7045270667"], ["Kamdhenu Cars", "SG Highway", "9909006000"], ["Jolly Motors", "SG Highway", "9924097777"], ["Concept Hyundai SG Highway", "New York Complex, SG Highway", "7949108465"], ["Vijay Sales - Maninagar", "Shreeji Plaza, Maninagar", "7966026602"], ["Pmp Electronics", "Maninagar", "9825444444"], ["Shree Navkar Electronics", "Maninagar", "9825000000"]];
+let tab='own';
+function login(){document.getElementById('app').innerHTML=
+'<h1>🔍 Find Buyers</h1><div class="sub">Home setup Property Dealer — Homes in Ratnadeep Flora, 210, opp. Sv Square, Ahmedabad, Ahmedabad — Homes in Ahmedabad · Ahmedabad<br>View buyers and leading business owners in your area.</div>'+
+'<input id="pw" type="password" placeholder="Password"><button class="btn" onclick="check()">View Buyers →</button>'}
+function check(){if(document.getElementById('pw').value=='leadsmind2026')show();else alert('Incorrect password');}
+function show(){
+ let body='';
+ if(tab=='own'){
+  body=owners.map(x=>'<div class="row"><span class="tag">POTENTIAL BUYER</span><div class="name">'+x[0]+'</div>'+
+  '<div class="meta">📍 '+x[1]+', Ahmedabad</div><div class="meta">📞 +91 '+x[2]+'</div>'+
+  '<div class="acts"><a class="act call" href="tel:+91'+x[2]+'">📞 Call</a>'+
+  '<a class="act wa" href="https://wa.me/91'+x[2]+'" target="_blank">💬 WhatsApp</a></div></div>').join('');
+ }else{
+  body='<div class="row"><span class="tag tagv">VERIFIED BUYERS</span><div class="note" style="margin-top:10px">Verified buyers who have shown interest in properties on Instagram and Facebook are added here daily, with name, area, budget and contact details. Paid clients are connected with these buyers directly.</div></div>';
+ }
+ document.getElementById('app').innerHTML=
+ '<h1>🔍 Find Buyers — Ahmedabad</h1><div class="sub">Exclusive list for Home setup Property Dealer — Homes in Ratnadeep Flora, 210, opp. Sv Square, Ahmedabad, Ahmedabad — Homes in Ahmedabad</div>'+
+ '<div class="tabs"><button class="tab '+(tab=='ver'?'on':'')+'" onclick="tab=\'ver\';show()">🔥 Verified Buyers</button>'+
+ '<button class="tab '+(tab=='own'?'on':'')+'" onclick="tab=\'own\';show()">🏪 Potential Buyers</button></div>'+body;}
+login();
+</script></body></html>
